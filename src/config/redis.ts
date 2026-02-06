@@ -6,7 +6,7 @@ export const redisClient: RedisClientType = createClient({ url: redisUrl });
 
 redisClient.on('error', (err) => {
     console.error('Redis Client Error', err);
-});
+});   
 redisClient.on('connect', () => {
     console.info('Redis client connected to', redisUrl);
 });
